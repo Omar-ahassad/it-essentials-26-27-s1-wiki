@@ -1,11 +1,12 @@
 # Personages
 
-De belangrijkste personages uit dit universum.
+De bekendste Pokémon uit het Pokémon-universum.
 
-Vervang de drie regels met `VUL AAN` door echte personages, en vul de tabel verder aan tot ze er **minstens vijf** bevat.
-
-| Naam | Rol | Eerste verschijning |
-|---|---|---|
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
+| Naam      | Rol                                              | Eerste verschijning                    |
+| --------- | ------------------------------------------------ | -------------------------------------- |
+| Pikachu   | Elektrische Pokémon en mascotte van de franchise | Pokémon Red en Green (1996)            |
+| Charizard | Vuur- en vliegende Pokémon                       | Pokémon Red en Green (1996)            |
+| Mewtwo    | Legendarische Pokémon met psychische krachten    | Pokémon Red en Green (1996)            |
+| Lucario   | Vecht- en staalpokémon                           | Pokémon Diamond en Pearl (2006, games) |
+| Greninja  | Water- en duisterpokémon                         | Pokémon X en Y (2013)                  |
+| Rayquaza  | Legendarische drakenpokémon                      | Pokémon Ruby en Sapphire (2002)        |
