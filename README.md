@@ -11,3 +11,4 @@ In deze wiki bespreek ik bekende personages, locaties en legendarische Pokémon.
 
 - [Personages](docs/personages.md)
 - [Locaties](docs/locaties.md)
+- [Legendarische Pokémon](docs/legendarische-pokemon.md)
