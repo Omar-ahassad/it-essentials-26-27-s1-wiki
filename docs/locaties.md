@@ -1,17 +1,28 @@
 # Locaties
 
-De plaatsen waar dit universum zich afspeelt.
+Bekende locaties uit de wereld van Pokémon.
 
-Vervang de voorbeelden hieronder door **minstens drie** locaties uit je eigen universum, elk met een korte beschrijving van twee tot vier zinnen.
+## Pallet Town
 
-## VUL AAN
+Een klein dorp in de regio Kanto waar Ash Ketchum zijn avontuur begint.
+Hier bevindt zich ook het laboratorium van Professor Oak.
 
-VUL AAN: waar ligt deze plek, wie komt er, en waarom is ze belangrijk voor het verhaal?
+## Viridian Forest
 
-## VUL AAN
+Een groot bos in Kanto waar veel insectenpokémon leven.
+Trainers kunnen hier wilde Pokémon vangen en trainen.
 
-VUL AAN
+## Cerulean City
 
-## VUL AAN
+Een stad in Kanto die bekendstaat om haar Pokémon Gym.
+Hier kunnen trainers vechten tegen Misty om een badge te verdienen.
 
-VUL AAN
+## Indigo Plateau
+
+Een belangrijke locatie waar de Pokémon League plaatsvindt.
+Hier nemen sterke trainers het op tegen de Elite Four.
+
+## Lavender Town
+
+Een mysterieuze stad die bekendstaat om de Pokémon Tower.
+Deze locatie wordt vaak geassocieerd met spookpokémon.
